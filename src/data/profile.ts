@@ -22,6 +22,15 @@ type AiWork = { name: string; tag: string; text: string; stack: string[]; inside
 
 export const aiWork: AiWork[] = [
   {
+    name: "Sanad AI, bilingual support assistant",
+    video: "/sanad.webm",
+    poster: "/shots/sanad.jpg",
+    tag: "Laravel + Foundry",
+    text: "Answers in Arabic and English from documents with citations, says when it doesn't know, and needs staff approval before any payment link. Demo with a made-up club.",
+    stack: ["Laravel 13", "Microsoft Foundry", "RAG", "Tool calling", "SkipCash package"],
+    inside: ["25 of 25 on a small hand-written test set", "Payment amount comes from the order, not the model", "Code at github.com/leoshiva8760/sanad-ai"],
+  },
+  {
     name: "AI call-centre assistant, admin platform",
     tag: "Client work",
     text: "Contributed to the back office of a chatbot: knowledge-base documents, analytics, review of unanswered questions and access control.",
