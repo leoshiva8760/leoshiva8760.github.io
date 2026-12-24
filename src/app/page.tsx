@@ -111,7 +111,7 @@ export default function Home() {
                   <p className="mt-2 text-muted">{p.text}</p>
                   <ul className="mt-3 list-disc pl-5 text-sm text-muted">{p.inside?.map((t) => <li key={t}>{t}</li>)}</ul>
                   <div className="mt-4 flex flex-wrap gap-2">{p.stack?.map((t) => <span key={t} className="chip">{t}</span>)}</div>
-                  {p.link && <a href={p.link} target="_blank" rel="noreferrer" className="mt-auto pt-4 font-medium text-accent">Visit live site ↗</a>}
+                  {p.link && <a href={p.link} target="_blank" rel="noreferrer" className="mt-auto pt-4 font-medium text-accent">{p.link.startsWith("https://github.com/") ? "View code ↗" : "Visit live site ↗"}</a>}
                 </article>
               </Reveal>
             ))}

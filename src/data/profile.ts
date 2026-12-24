@@ -15,7 +15,7 @@ export const stats = [
   { value: 9, suffix: "+", label: "years building software" },
   { value: 4, suffix: "+", label: "years onsite in Qatar" },
   { value: 7, suffix: "", label: "payment gateways integrated" },
-  { value: 8, suffix: "", label: "key projects" },
+  { value: 9, suffix: "", label: "key projects" },
 ];
 
 type AiWork = { name: string; tag: string; text: string; stack: string[]; inside?: string[]; video?: string; poster?: string };
@@ -113,6 +113,13 @@ export const projects: Project[] = [
     text: "Online and mobile-billing donations with recurring payments.",
     stack: ["Laravel 5.2", "PHP", "MySQL", "CyberSource", "QPay", "Apple Pay"],
     inside: ["QNB, QPay and Apple Pay checkout", "Vodafone and Timwe mobile billing", "Scheduled recurring charges and status checks", "Reconciliation and SMS receipts"],
+  },
+  {
+    name: "Laravel SkipCash", client: "Open-source package", featured: true,
+    text: "My Laravel package for SkipCash payments: create, check and refund, with a safe webhook. Tested with fake responses, not yet on the SkipCash sandbox.",
+    link: "https://github.com/leoshiva8760/laravel-skipcash",
+    stack: ["Laravel 11–13", "PHP 8.2+", "PHPUnit", "GitHub Actions"],
+    inside: ["HMAC-SHA256 signed requests", "Webhook re-checks the payment with SkipCash", "Automated tests on PHP 8.3 and 8.4"],
   },
   { name: "SidePlayR", client: "USA client", text: "Gaming backend for players, purchases, banking and inventory." },
   { name: "Its Your Skills", client: "Job portal", text: "Skill and job matching with Google Maps." },
